@@ -7,24 +7,31 @@
 <title>Caça-Vagas com Claude</title>
 <meta property="og:title" content="Caça-Vagas com Claude">
 <meta property="og:description" content="O Claude explica em meio minuto.">
-<meta property="og:image" content="https://bacellrr-sketch.github.io/neurotec-explica/vagas/capa.jpg">
+<meta property="og:image" content="https://bacellrr-sketch.github.io/neurotec-explica/vagas/cartao.jpg">
 <style>
   :root { color-scheme: dark; }
   body { margin:0; background:#0b0f16; color:#eef1f5; font:17px/1.45 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; }
   main { max-width:420px; margin:0 auto; padding:16px 16px 32px; }
-  video { display:block; width:100%; max-height:72vh; border-radius:16px; background:#05070c; object-fit:contain; }
+  video { display:block; width:100%; max-height:62vh; border-radius:16px; background:#05070c; object-fit:contain; }
   h1 { font-size:20px; font-weight:600; line-height:1.25; margin:16px 0 4px; }
   p { margin:0 0 16px; color:#a7b0bd; }
-  a { display:block; text-align:center; padding:16px; border-radius:12px; background:#e08a66; color:#1d0f08; font-weight:600; text-decoration:none; }
+  a { display:block; text-align:center; padding:16px; border-radius:12px; background:#e08a66; color:#1d0f08; font-weight:600; text-decoration:none; margin-top:10px; }
   a:focus-visible { outline:3px solid #fff; outline-offset:3px; }
+  button { display:block; width:100%; margin-top:8px; padding:10px; border:1px solid #2a3240; border-radius:10px; background:#141a24; color:#eef1f5; font:inherit; }
 </style>
 </head>
 <body>
 <main>
-  <video src="video.mp4" poster="capa.jpg" controls playsinline preload="metadata"></video>
+  <video src="video.mp4" poster="capa.jpg" autoplay muted controls playsinline preload="auto"></video>
+  <button id="som" type="button">Toque para ouvir</button>
   <h1>Caça-Vagas com Claude</h1>
   <p>R$ 5, uma vez só. Para usar com o Claude.</p>
-  <a href="https://pay.cakto.com.br/o9fihv6_1477998">Quero o Caça-Vagas</a>
+  <a href="https://pay.cakto.com.br/o9fihv6_1477998">Pegue o seu Caça-Vagas por R$ 5</a>
 </main>
+<script>
+  const v = document.querySelector("video"), b = document.getElementById("som");
+  b.onclick = () => { v.muted = false; v.currentTime = 0; v.play(); b.remove(); };
+  v.play().catch(() => {});
+</script>
 </body>
 </html>
