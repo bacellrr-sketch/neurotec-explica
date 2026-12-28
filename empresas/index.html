@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Vídeos de marketing para empresas | Neurotec</title>
+<meta property="og:title" content="Vídeos de marketing para empresas | Neurotec">
+<meta property="og:description" content="Veja em 37 segundos o estilo que criamos.">
+<meta property="og:image" content="https://bacellrr-sketch.github.io/neurotec-explica/empresas/cartao.jpg">
+<style>
+  body { margin:0; background:#ecebe4; color:#14181c; font:17px/1.45 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; }
+  main { max-width:420px; margin:0 auto; padding:16px 16px 32px; }
+  video { display:block; width:100%; max-height:68vh; border-radius:16px; background:#000; object-fit:contain; }
+  h1 { font-size:20px; font-weight:600; line-height:1.25; margin:16px 0 4px; }
+  p { margin:0 0 16px; color:#4b535b; }
+  a { display:block; text-align:center; padding:16px; border-radius:12px; background:#14181c; color:#fff; font-weight:600; text-decoration:none; }
+  button { display:block; width:100%; margin-top:8px; padding:10px; border:1px solid #bdbbb0; border-radius:10px; background:#fff; color:#14181c; font:inherit; }
+</style>
+</head>
+<body>
+<main>
+  <video src="video.mp4" poster="capa.jpg" autoplay muted controls playsinline preload="auto"></video>
+  <button id="som" type="button">Toque para ouvir</button>
+  <h1>Vídeos de marketing para empresas</h1>
+  <p>Apresentamos seu projeto, serviço ou site em um vídeo curto neste estilo.</p>
+  <a href="https://ig.me/m/neurotec.vaults">Falar com a Neurotec</a>
+</main>
+<script>
+  const v = document.querySelector("video"), b = document.getElementById("som");
+  b.onclick = () => { v.muted = false; v.currentTime = 0; v.play(); b.remove(); };
+  v.play().catch(() => {});
+</script>
+</body>
+</html>
